@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><title>SafeTransfer | Register</title><link rel="stylesheet" href="style.css"></head>
+<body>
+  <header class="navbar"><a href="index.html" class="logo">SafeTransfer</a><nav><ul><li><a href="index.html">Back to Login</a></li></ul></nav></header>
+  <div class="container">
+    <div class="card" style="max-width: 550px; margin: 2rem auto;">
+      <h2 class="text-center">Create an Account</h2>
+      <p class="text-center text-gray" style="margin-bottom: 1.5rem;">Join the safest financial network in the Philippines. Identity verification is required under the Data Privacy Act.</p>
+      
+      <form onsubmit="handleRegister(event)">
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+          <div><label>First Name</label><input type="text" id="reg-fname" placeholder="As shown on ID" required></div>
+          <div><label>Last Name</label><input type="text" id="reg-lname" placeholder="As shown on ID" required></div>
+        </div>
+        
+        <label>Email Address</label><input type="email" id="reg-email" placeholder="juan@example.com" required>
+        <label>Mobile Number (For OTP Verification)</label><input type="tel" placeholder="+63 900 000 0000" required>
+        
+        <div class="info-box" style="margin: 1rem 0; padding: 1rem;">
+          <h4 style="margin-top: 0; margin-bottom: 0.5rem;">KYC Verification</h4>
+          <label>Select Government ID</label>
+          <select id="reg-idtype" required>
+            <option value="">Choose ID type...</option>
+            <option>Philippine Passport</option>
+            <option>Driver's License</option>
+            <option>UMID / SSS</option>
+            <option>National ID (PhilSys)</option>
+          </select>
+          <label>Upload ID Photo</label><input type="file" id="reg-photo" accept="image/*" required>
+        </div>
+
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+          <div><label>Create Password</label><input type="password" id="reg-pass" placeholder="At least 8 characters" required></div>
+          <div><label>Confirm Password</label><input type="password" id="reg-confirm" placeholder="Type password again" required></div>
+        </div>
+
+        <label style="display: flex; align-items: center; gap: 10px; cursor: pointer; font-weight: normal; margin-bottom: 1rem; font-size: 0.85rem;">
+          <input type="checkbox" required style="width: auto; margin: 0;"> I agree to the SafeTransfer Terms of Service and Escrow Policies.
+        </label>
+
+        <button type="submit" class="btn">Register & Verify Identity</button>
+        <p class="text-center" style="margin-top: 1.5rem; font-size: 0.9rem;">Already have an account? <a href="index.html" style="color: var(--accent); font-weight: bold;">Login here</a></p>
+      </form>
+    </div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

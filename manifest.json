@@ -1,0 +1,21 @@
+{
+  "name": "SafeTransfer",
+  "short_name": "SafeTransfer",
+  "description": "Secure Financial Network for the Philippines",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#f5f5f5",
+  "theme_color": "#004d00",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

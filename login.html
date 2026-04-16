@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>SafeTransfer | Login</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <a href="index.html" class="logo">SafeTransfer</a>
+    <nav><ul><li><a href="index.html">Back to Home</a></li><li><button id="dark-mode-toggle" style="background: none; border: none; color: white; cursor: pointer;">🌙</button></li></ul></nav>
+  </header>
+
+  <div class="container">
+    <div class="card" style="max-width: 500px; margin: 4rem auto;">
+      <div id="login-section">
+        <h2 class="text-center">Account Access</h2>
+        <form onsubmit="handleLogin(event)">
+          <label>Email / Phone Number</label><input type="text" required>
+          <label>Password</label><input type="password" required>
+          <button type="submit" class="btn">Secure Login</button>
+        </form>
+        <p class="text-center" style="margin-top: 1rem;"><a href="forgot-password.html" style="color: var(--accent); text-decoration: none;">Forgot Password?</a></p>
+        <hr style="border: 0; border-top: 1px solid #eee; margin: 1.5rem 0;">
+        <button type="button" class="btn btn-outline" onclick="toggleAuth()">Create an Account</button>
+      </div>
+
+      <div id="register-section" class="hidden">
+        <h2 class="text-center">Create an Account</h2>
+        <form onsubmit="event.preventDefault(); alert('Documents submitted for review.'); toggleAuth();">
+          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+            <div><label>First Name</label><input type="text" required></div>
+            <div><label>Last Name</label><input type="text" required></div>
+          </div>
+          <label>Email Address</label><input type="email" required>
+          <div class="info-box">
+            <label>Government ID Type</label><select required><option>Philippine Passport</option><option>Driver's License</option></select>
+            <label>Upload ID Photo</label><input type="file" required>
+          </div>
+          <label>Create Password</label><input type="password" required>
+          <button type="submit" class="btn">Register & Verify Identity</button>
+        </form>
+        <button type="button" class="btn btn-outline" style="margin-top: 1rem;" onclick="toggleAuth()">Back to Login</button>
+      </div>
+    </div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

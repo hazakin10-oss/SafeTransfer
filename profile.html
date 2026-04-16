@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><title>SafeTransfer | Profile</title><link rel="stylesheet" href="style.css"></head>
+<body>
+  <header class="navbar">
+    <a href="dashboard.html" class="logo">SafeTransfer</a>
+    <nav><ul><li><a href="about.html">About Us</a></li><li><a href="contact.html">Contact</a></li><li><a href="#" onclick="logout()" style="color: #ffcccc;">Logout</a></li><li><button id="dark-mode-toggle" style="background:none;border:none;color:white;font-size:1.2rem;cursor:pointer;">🌙</button></li></ul></nav>
+  </header>
+  <div class="container">
+    <div class="dashboard-grid">
+      <div class="dash-sidebar">
+        <ul>
+          <li><a href="dashboard.html">Transactions</a></li>
+          <li class="active"><a href="profile.html">My Profile</a></li>
+          <li><a href="settings.html">Security Settings</a></li>
+        </ul>
+      </div>
+      <div class="dash-content">
+        <div class="card">
+          <h2>My Profile</h2>
+          <div style="display: flex; gap: 2rem; align-items: center; margin-bottom: 2rem;">
+            <div style="width: 80px; height: 80px; background: var(--accent); color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 2rem; font-weight: bold;">JD</div>
+            <div><h3 style="margin: 0;">Juan Dela Cruz</h3><p class="text-gray" style="margin: 0;">juan.delacruz@email.com</p><span class="status-badge status-completed" style="display: inline-block; margin-top: 5px;">✓ Fully Verified (KYC Tier 2)</span></div>
+          </div>
+          <form onsubmit="event.preventDefault(); alert('Profile updated!');">
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+              <div><label>First Name</label><input type="text" value="Juan" readonly></div>
+              <div><label>Last Name</label><input type="text" value="Dela Cruz" readonly></div>
+            </div>
+            <label>Phone Number</label><input type="text" value="+63 912 345 6789">
+            <label>Government ID on File</label><input type="text" value="Philippine Passport (Ends in 8421)" readonly disabled>
+            <button type="submit" class="btn btn-auto" style="margin-top: 1rem;">Save Profile Changes</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

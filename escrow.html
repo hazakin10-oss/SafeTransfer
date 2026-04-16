@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><title>SafeTransfer | Escrow</title><link rel="stylesheet" href="style.css"></head>
+<body>
+  <header class="navbar"><a href="dashboard.html" class="logo">SafeTransfer</a><nav><ul><li><a href="#" onclick="logout()" style="color:#ffcccc;">Logout</a></li></ul></nav></header>
+  <div class="container">
+    <div class="card" style="max-width: 600px; margin: 0 auto;">
+      <h2 class="text-center">Active Escrow</h2>
+      <div class="info-box" style="font-size: 1.1rem; line-height: 1.8;">
+        <p><strong>Counterparty:</strong> <span id="escrow-counterparty"></span></p>
+        <p><strong>Item:</strong> <span id="escrow-item"></span></p>
+        <p><strong>Amount Locked:</strong> <span id="escrow-amount"></span></p>
+        <p><strong>Status:</strong> <span style="color: #f57c00; font-weight: bold;" id="escrow-status-text">AWAITING BUYER CONFIRMATION</span></p>
+        <p><strong>Auto-Release In:</strong> 47 Hours, 12 Mins</p>
+      </div>
+      <div id="escrow-actions" style="display: flex; gap: 1rem; flex-wrap: wrap;">
+        <button class="btn" style="flex: 1; min-width: 150px;" onclick="confirmReceipt()">Confirm Item Received</button>
+        <a href="dispute.html" class="btn" style="flex: 1; min-width: 150px; background: #c62828; text-decoration:none;">File a Dispute</a>
+      </div>
+      <a href="dashboard.html" class="btn btn-outline" style="margin-top: 1rem; display:block; text-align:center;">Return to Dashboard</a>
+    </div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

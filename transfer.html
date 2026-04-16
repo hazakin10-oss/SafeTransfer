@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><title>SafeTransfer | Transfer</title><link rel="stylesheet" href="style.css"></head>
+<body>
+  <header class="navbar"><a href="dashboard.html" class="logo">SafeTransfer</a><nav><ul><li><a href="#" onclick="logout()" style="color:#ffcccc;">Logout</a></li></ul></nav></header>
+  <div class="container">
+    <div class="card" style="max-width: 600px; margin: 0 auto;">
+      <h2>Initiate Protected Transfer</h2>
+      <p class="text-gray" style="margin-bottom: 1.5rem;">Funds will be placed in a segregated escrow account managed by the platform.</p>
+      <form onsubmit="handleTransfer(event)">
+        <label>Receiver Username or Email:</label><input type="text" id="transfer-receiver" placeholder="e.g., techstoreph" required>
+        <label>Payment Amount (PHP):</label><input type="number" id="transfer-amount" placeholder="0.00" min="1" required>
+        <label>Description of Goods or Services:</label><input type="text" id="transfer-desc" placeholder="What are you paying for?" required>
+        <label>Agreed Delivery Period:</label><select><option>Standard Holding (72 Hours / 3 Days)</option><option>Extended Holding (Up to 7 Days)</option></select>
+        <button type="submit" class="btn" style="margin-top: 1rem;">Lock Funds in Escrow</button>
+        <a href="dashboard.html" class="btn btn-outline" style="margin-top: 10px; display:block; text-align:center;">Cancel</a>
+      </form>
+    </div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

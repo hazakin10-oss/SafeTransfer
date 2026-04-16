@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><title>SafeTransfer | Dashboard</title><link rel="stylesheet" href="style.css"></head>
+<body>
+  <header class="navbar">
+    <a href="dashboard.html" class="logo">SafeTransfer</a>
+    <nav><ul><li><a href="about.html">About Us</a></li><li><a href="contact.html">Contact</a></li><li><a href="#" onclick="logout()" id="nav-logout" style="color: #ffcccc;">Logout</a></li><li><button id="dark-mode-toggle" style="background:none;border:none;color:white;font-size:1.2rem;cursor:pointer;">🌙</button></li></ul></nav>
+  </header>
+  <div class="container">
+    <div class="dashboard-grid">
+      <div class="dash-sidebar">
+        <ul>
+          <li class="active"><a href="dashboard.html">Transactions</a></li>
+          <li><a href="profile.html">My Profile</a></li>
+          <li><a href="settings.html">Security Settings</a></li>
+        </ul>
+      </div>
+      <div class="dash-content">
+        <div class="card" style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem;">
+          <div><h2 style="border: none; margin: 0;">Welcome, Juan</h2><p style="font-size: 2.2rem; font-weight: bold; color: var(--accent);" id="display-balance"></p><p style="font-size: 0.9rem;" class="text-gray">Available Wallet Balance</p></div>
+          <div style="flex: 1; max-width: 250px;"><a href="transfer.html" class="btn">+ Protected Transfer</a><a href="deposit.html" class="btn btn-outline" style="margin-top: 10px; margin-bottom: 10px;">Deposit Funds</a><a href="withdraw.html" class="btn btn-outline">Withdraw Funds</a></div>
+        </div>
+        <div class="card">
+          <h3>Transaction History</h3>
+          <p style="font-size: 0.85rem;" class="text-gray">All transactions are recorded through time-stamped and traceable logs.</p>
+          <div style="overflow-x: auto;">
+            <table>
+              <thead><tr><th>Date</th><th>Type</th><th>Counterparty</th><th>Amount</th><th>Status</th></tr></thead>
+              <tbody id="transaction-table-body"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

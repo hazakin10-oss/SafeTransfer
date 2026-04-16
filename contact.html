@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><title>SafeTransfer | Contact</title><link rel="stylesheet" href="style.css"></head>
+<body>
+  <header class="navbar">
+    <a href="index.html" class="logo">SafeTransfer</a>
+    <nav><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="contact.html">Contact</a></li><li><button id="dark-mode-toggle" style="background:none;border:none;color:white;font-size:1.2rem;cursor:pointer;">🌙</button></li></ul></nav>
+  </header>
+  <div class="container">
+    <div class="card">
+      <h2>Contact & Support</h2>
+      <p>Transparency and user support are our top priorities. Whether you need help navigating a dispute or setting up your merchant account, our team is here to assist you.</p>
+      <div class="info-box">
+        <h3 style="margin-top: 0;">Customer Support Operations</h3>
+        <p>Our dedicated Customer Support Staff handles dispute resolution and user assistance, operating alongside our Cybersecurity Specialists to ensure your data and funds remain protected.</p>
+        <p><strong>Email:</strong> support@safetransfer.ph</p>
+        <p><strong>Corporate Office:</strong> Batangas City 4200, Philippines</p>
+        <p><strong>Hotline:</strong> 1-800-SAFE-PH</p>
+      </div>
+      <form onsubmit="event.preventDefault(); alert('Message sent to Customer Support!'); window.location.href='index.html';">
+        <label>Full Name</label><input type="text" placeholder="Juan Dela Cruz" required>
+        <label>Email Address</label><input type="email" placeholder="juan@example.com" required>
+        <label>Message / Inquiry</label><textarea rows="5" placeholder="How can our team help you today?" required></textarea>
+        <button type="submit" class="btn">Send Secure Message</button>
+      </form>
+    </div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

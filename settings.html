@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><title>SafeTransfer | Settings</title><link rel="stylesheet" href="style.css"></head>
+<body>
+  <header class="navbar">
+    <a href="dashboard.html" class="logo">SafeTransfer</a>
+    <nav><ul><li><a href="about.html">About Us</a></li><li><a href="contact.html">Contact</a></li><li><a href="#" onclick="logout()" style="color: #ffcccc;">Logout</a></li><li><button id="dark-mode-toggle" style="background:none;border:none;color:white;font-size:1.2rem;cursor:pointer;">🌙</button></li></ul></nav>
+  </header>
+  <div class="container">
+    <div class="dashboard-grid">
+      <div class="dash-sidebar">
+        <ul>
+          <li><a href="dashboard.html">Transactions</a></li>
+          <li><a href="profile.html">My Profile</a></li>
+          <li class="active"><a href="settings.html">Security Settings</a></li>
+        </ul>
+      </div>
+      <div class="dash-content">
+        <div class="card">
+          <h2>Security Settings</h2>
+          <p class="text-gray">Manage your account security and notification preferences.</p>
+          <div class="info-box">
+            <h3 style="margin-top: 0;">Two-Factor Authentication (2FA)</h3>
+            <p>Protect your account with an extra layer of security. We require an OTP via SMS for all outgoing transfers.</p>
+            <label style="display: flex; align-items: center; gap: 10px; cursor: pointer; font-weight: normal;"><input type="checkbox" checked style="width: auto; margin: 0;"> Enable SMS OTP Verification</label>
+          </div>
+          <h3 style="margin-top: 2rem;">Change Password</h3>
+          <form onsubmit="event.preventDefault(); alert('Password updated securely.');">
+            <input type="password" placeholder="Current Password" required>
+            <input type="password" placeholder="New Password" required>
+            <input type="password" placeholder="Confirm New Password" required>
+            <button type="submit" class="btn btn-auto">Update Password</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

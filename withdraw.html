@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><title>SafeTransfer | Withdraw</title><link rel="stylesheet" href="style.css"></head>
+<body>
+  <header class="navbar"><a href="dashboard.html" class="logo">SafeTransfer</a><nav><ul><li><a href="#" onclick="logout()" style="color:#ffcccc;">Logout</a></li></ul></nav></header>
+  <div class="container">
+    <div class="card" style="max-width: 500px; margin: 0 auto;">
+      <h2>Withdraw Funds</h2>
+      <p class="text-gray" style="margin-bottom: 1.5rem;">Transfer your available balance to an external account.</p>
+      <form onsubmit="handleWithdraw(event)">
+        <label>Destination Account:</label><select id="withdraw-dest" required><option>Linked Bank Account (Ends in 1234)</option><option>GCash Wallet (0912***6789)</option></select>
+        <label>Withdraw Amount (PHP):</label><input type="number" id="withdraw-amount" placeholder="0.00" min="100" required>
+        <button type="submit" class="btn" style="margin-top: 1rem;">Process Withdrawal</button>
+        <a href="dashboard.html" class="btn btn-outline" style="margin-top: 10px; display:block; text-align:center;">Cancel</a>
+      </form>
+    </div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

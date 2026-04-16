@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>SafeTransfer | Login</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  
+  <header class="navbar">
+    <a href="index.html" class="logo">SafeTransfer</a>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><button id="dark-mode-toggle" style="background:none; border:none; color:white; font-size:1.2rem; cursor:pointer;">🌙</button></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="container" style="min-height: calc(100vh - 100px); display: flex; flex-direction: column; align-items: center; justify-content: center;">
+    
+    <div class="card" style="width: 100%; max-width: 450px; padding: 2.5rem; text-align: center; box-shadow: 0 4px 15px rgba(0,0,0,0.05); margin-bottom: 2rem;">
+      <h2 style="margin-top: 0; color: #333; font-size: 1.8rem; margin-bottom: 1rem; border: none;">Account Access</h2>
+      <hr style="border: 0; border-top: 1px solid #eaeaea; margin-bottom: 1.5rem;">
+      <p style="color: #888; font-size: 0.95rem; margin-bottom: 2rem;">Secure. Hold. Protect.</p>
+      
+      <form onsubmit="handleLogin(event)" style="text-align: left;">
+        <div style="margin-bottom: 1.25rem;">
+          <label style="display: block; font-weight: bold; font-size: 0.85rem; margin-bottom: 8px; color: #111;">Email / Phone Number</label>
+          <input type="text" value="juan@example.com" style="width: 100%; padding: 12px; border: 1px solid #ccc; border-radius: 6px; box-sizing: border-box;" required>
+        </div>
+        
+        <div style="margin-bottom: 1.25rem;">
+          <label style="display: block; font-weight: bold; font-size: 0.85rem; margin-bottom: 8px; color: #111;">Password</label>
+          <input type="password" value="..........." style="width: 100%; padding: 12px; border: 1px solid #ccc; border-radius: 6px; box-sizing: border-box;" required>
+        </div>
+        
+        <p style="text-align: center; color: #2e7d32; font-size: 0.85rem; margin: 1.5rem 0;">
+          🔒 2FA Security: Identity verification active
+        </p>
+        
+        <button type="submit" class="btn" style="background-color: #2e7d32; color: white; width: 100%; padding: 14px; border: none; border-radius: 6px; font-weight: bold; cursor: pointer; font-size: 1rem;">Secure Login</button>
+        
+        <div style="display: flex; justify-content: space-between; margin-top: 1.5rem; font-size: 0.85rem;">
+          <a href="forgot-password.html" style="color: #2e7d32; text-decoration: none;">Forgot Password?</a>
+          <a href="register.html" style="color: #2e7d32; text-decoration: none; font-weight: bold;">Create an Account</a>
+        </div>
+      </form>
+    </div>
+
+    <footer style="text-align: center; color: #888; font-size: 0.85rem;">
+      <p style="margin-bottom: 10px;">&copy; 2026 SafeTransfer Philippines. All rights reserved.</p>
+      <a href="admin-login.html" style="color: #1b5e20; font-weight: bold; text-decoration: none; transition: 0.2s;">🔒 Authorized Staff & Admin Portal</a>
+    </footer>
+
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

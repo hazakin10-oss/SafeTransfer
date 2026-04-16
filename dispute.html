@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><title>SafeTransfer | Dispute</title><link rel="stylesheet" href="style.css"></head>
+<body>
+  <header class="navbar"><a href="dashboard.html" class="logo">SafeTransfer</a><nav><ul><li><a href="#" onclick="logout()" style="color:#ffcccc;">Logout</a></li></ul></nav></header>
+  <div class="container">
+    <div class="card" style="max-width: 600px; margin: 0 auto;">
+      <h2>Dispute Resolution Center</h2>
+      <p style="color: #c62828; font-weight: bold; margin-bottom: 0.5rem;">Status: Funds Locked in Escrow</p>
+      <form onsubmit="submitDispute(event)">
+        <label>Upload Supporting Evidence:</label>
+        <span style="font-size: 0.8rem; display: block; margin-bottom: 0.5rem;" class="text-gray">(e.g., Proof of delivery, transaction screenshots, or communication records. Max 5MB.)</span>
+        <input type="file" required accept="image/*,.pdf">
+        <label>Statement / Rationale:</label><textarea rows="4" placeholder="Explain the discrepancy or issue in detail..." required></textarea>
+        <button type="submit" class="btn" style="background: #c62828;">Submit Evidence to Review Team</button>
+        <a href="dashboard.html" class="btn btn-outline" style="margin-top: 10px; display:block; text-align:center;">Cancel & Return</a>
+      </form>
+    </div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
